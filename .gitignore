@@ -32,3 +32,7 @@ next-env.d.ts
 .planning/
 NEXT.md
 CLAUDE.md
+
+# tally: everything under .tally/ is local except the team config (ADR-009)
+.tally/*
+!.tally/config.toml
